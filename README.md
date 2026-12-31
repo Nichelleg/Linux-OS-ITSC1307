@@ -70,7 +70,7 @@ This repository serves as both an academic record and part of my professional AI
 ## Coursework & Laboratory Activities
 
 | Area | Technical Focus | 
-|------|-----------------|---------------|
+|------|-----------------|
 | Linux Fundamentals | Operating system concepts and Linux environment | 
 | Command-Line Navigation | Terminal commands and directory management | 
 | File Management | File operations, paths, and directory structures | 
