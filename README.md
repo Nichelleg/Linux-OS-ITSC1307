@@ -1,11 +1,10 @@
 # Linux Operating Systems | ITSC 1307
 
 **Official Course:** UNIX I  
-**Student:** Nichelle Graf  
-**Program:** Bachelor of Applied Technology — Applied AI & Robotics  
-**Institution:** Houston City College  
-**Semester:** Fall 2025  
-**Status:** Completed
+Nichelle Graf  
+**Program:** Bachelor of Applied Technology — AI & Robotics  
+Houston City College | Fall 2025  
+**Instructor:** Yaritza Garcia Rivera
 
 ---
 
@@ -70,17 +69,15 @@ This repository serves as both an academic record and part of my professional AI
 
 ## Coursework & Laboratory Activities
 
-| Area | Technical Focus | Documentation |
+| Area | Technical Focus | 
 |------|-----------------|---------------|
-| Linux Fundamentals | Operating system concepts and Linux environment | To be added |
-| Command-Line Navigation | Terminal commands and directory management | To be added |
-| File Management | File operations, paths, and directory structures | To be added |
-| Permissions & Security | File ownership, access control, and permissions | To be added |
-| Process Management | Processes, system resources, and monitoring | To be added |
-| Linux Administration | Users, groups, packages, and configuration | To be added |
-| Shell Fundamentals | Bash commands and automation concepts | To be added |
-
-*Completed assignments and laboratory documentation will be uploaded as materials are reviewed.*
+| Linux Fundamentals | Operating system concepts and Linux environment | 
+| Command-Line Navigation | Terminal commands and directory management | 
+| File Management | File operations, paths, and directory structures | 
+| Permissions & Security | File ownership, access control, and permissions | 
+| Process Management | Processes, system resources, and monitoring | 
+| Linux Administration | Users, groups, packages, and configuration | 
+| Shell Fundamentals | Bash commands and automation concepts | 
 
 ---
 
@@ -184,8 +181,6 @@ Linux-ITSC1307/
 └── Reflections/
 ```
 
-*Folders will be created as relevant coursework is added.*
-
 ---
 
 ## Portfolio Navigation
@@ -205,4 +200,4 @@ Linux-ITSC1307/
 ---
 
 *Completed Fall 2025 | Houston City College*  
-*Bachelor of Applied Technology — Applied AI & Robotics*
+*Bachelor of Applied Technology — AI & Robotics*
